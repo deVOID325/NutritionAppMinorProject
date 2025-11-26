@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_bg">#0F1722</color>
+    <color name="md_card">#0B1A26</color>
+    <color name="accent">#3DDC84</color>
+    <color name="muted">#94A3B8</color>
+    <color name="text_primary">#E6EDF3</color>
+    <color name="danger">#FF6B6B</color>
+</resources>

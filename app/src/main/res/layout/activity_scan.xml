@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/md_bg"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvScanTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scan a barcode"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvScanHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap START to open camera scanner or enter barcode manually"
+        android:textColor="@color/muted"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnStartScanner"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:text="Start Scanner"
+        android:backgroundTint="@color/accent"
+        android:textColor="@color/md_bg"/>
+
+    <Button
+        android:id="@+id/btnManualCode"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:text="Enter Barcode Manually"
+        android:backgroundTint="@color/md_card"
+        android:textColor="@color/text_primary"/>
+</LinearLayout>

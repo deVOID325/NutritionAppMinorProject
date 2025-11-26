@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.NutritionApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/md_bg</item>
+        <item name="android:windowBackground">@color/md_bg</item>
+        <item name="materialCardViewStyle">@style/ModernCard</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="ModernCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">6dp</item>
+    </style>
+</resources>
