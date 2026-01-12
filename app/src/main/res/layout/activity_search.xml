@@ -1,33 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:background="@color/md_bg"
-    android:padding="16dp"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="top">
 
-    <TextView
-        android:id="@+id/tvSearchTitle"
+    <EditText
+        android:id="@+id/searchInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@android:color/white"
+        android:hint="@string/hint_enter_food"
+        android:padding="12dp"
+        android:inputType="text"
+        android:autofillHints="foodName" />
+
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_search_food" />
+
+    <ProgressBar
+        android:id="@+id/loader"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Search foods"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:textColor="@color/text_primary"/>
-
-    <androidx.appcompat.widget.SearchView
-        android:id="@+id/searchView"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:queryHint="Search for a food or brand"
-        android:layout_marginTop="12dp"/>
+        android:layout_marginTop="20dp"
+        android:visibility="gone"
+        android:layout_gravity="center"/>
 
     <TextView
-        android:id="@+id/tvSearchHint"
+        android:id="@+id/resultText"
+        android:layout_marginTop="20dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Search results will show here."
-        android:textColor="@color/muted"
+        android:textSize="16sp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/searchRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
         android:layout_marginTop="16dp"/>
+
 </LinearLayout>

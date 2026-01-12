@@ -1,11 +1,40 @@
 package com.example.nutritionapp;
 
-// Simple POJO matching Nutrition-by-API-Ninjas response fields we use
 public class NutritionItem {
-    public String name;
-    public float calories;
-    public float serving_size_g;      // sometimes present
-    public float fat_total_g;
-    public float protein_g;
-    public float carbohydrates_total_g;
+    private String name;
+    private float calories;
+    private String barcode;
+
+    public NutritionItem() {
+        // Empty constructor for Retrofit/GSON
+    }
+
+    public NutritionItem(String name, float calories) {
+        this.name = name;
+        this.calories = calories;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public float getCalories() {
+        return calories;
+    }
+
+    public void setCalories(float calories) {
+        this.calories = calories;
+    }
+
+    public String getBarcode() {
+        return barcode;
+    }
+
+    public void setBarcode(String barcode) {
+        this.barcode = barcode;
+    }
 }

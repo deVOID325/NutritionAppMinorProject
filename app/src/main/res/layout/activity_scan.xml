@@ -1,44 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:background="@color/md_bg"
-    android:padding="16dp"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <TextView
-        android:id="@+id/tvScanTitle"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Scan a barcode"
-        android:textColor="@color/text_primary"
-        android:textSize="18sp"
-        android:textStyle="bold"/>
-
-    <TextView
-        android:id="@+id/tvScanHint"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Tap START to open camera scanner or enter barcode manually"
-        android:textColor="@color/muted"
-        android:layout_marginTop="8dp"/>
-
-    <Button
-        android:id="@+id/btnStartScanner"
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreview"
         android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:layout_marginTop="16dp"
-        android:text="Start Scanner"
-        android:backgroundTint="@color/accent"
-        android:textColor="@color/md_bg"/>
+        android:layout_height="match_parent" />
 
-    <Button
-        android:id="@+id/btnManualCode"
+    <!-- Dark overlay around scan box -->
+    <View
         android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:layout_marginTop="8dp"
-        android:text="Enter Barcode Manually"
-        android:backgroundTint="@color/md_card"
-        android:textColor="@color/text_primary"/>
-</LinearLayout>
+        android:layout_height="match_parent"
+        android:background="#88000000"/>
+
+    <!-- Transparent scan box -->
+    <View
+        android:id="@+id/scanBox"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_gravity="center"
+        android:background="@drawable/scan_box_bg"/>
+
+    <!-- Moving scan line -->
+    <View
+        android:id="@+id/scanLine"
+        android:layout_width="200dp"
+        android:layout_height="3dp"
+        android:background="#FF0000"
+        android:layout_gravity="center_horizontal"
+        android:translationY="80dp" />
+
+</FrameLayout>

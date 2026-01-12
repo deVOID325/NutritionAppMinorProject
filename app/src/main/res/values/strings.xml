@@ -1,3 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NutritionApp</string>
+    <string name="app_name">Nutrition App</string>
+
+    <!-- MainActivity buttons -->
+    <string name="btn_scan">Scan Food</string>
+    <string name="btn_search">Search Food</string>
+    <string name="btn_daily">Daily Tracker</string>
+    <string name="btn_history">7 Day History</string>
+
+    <!-- DailyActivity -->
+    <string name="total_calories">Total: 0 kcal</string>
+
+    <!-- HistoryActivity -->
+    <string name="last_7_days">Last 7 Days</string>
+
+    <!-- SearchActivity -->
+    <string name="hint_enter_food">Enter food name</string>
+    <string name="btn_search_food">Search</string>
+
+    <!-- Search Result Item -->
+    <string name="food_name_placeholder">Food Name</string>
+    <string name="calories_placeholder">Calories: 0</string>
+
+    <!-- Item actions -->
+    <string name="delete_item">Delete</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error">Error occurred</string>
 </resources>

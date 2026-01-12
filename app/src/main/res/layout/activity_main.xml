@@ -1,181 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/md_bg"
-    android:padding="16dp"
-    android:fillViewport="true">
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
 
-    <LinearLayout
+    <Button
+        android:id="@+id/btnScan"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:text="@string/btn_scan"
+        android:layout_marginTop="12dp" />
 
-        <!-- Header -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:gravity="center_vertical"
-            android:paddingBottom="12dp">
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_search"
+        android:layout_marginTop="12dp" />
 
-            <TextView
-                android:id="@+id/tvGreeting"
-                android:layout_width="0dp"
-                android:layout_weight="1"
-                android:layout_height="wrap_content"
-                android:text="Hey Dalima 👋"
-                android:textSize="20sp"
-                android:textColor="@color/text_primary"
-                android:textStyle="bold" />
+    <Button
+        android:id="@+id/btnDaily"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_daily"
+        android:layout_marginTop="12dp" />
 
-            <ImageView
-                android:layout_width="40dp"
-                android:layout_height="40dp"
-                android:src="@drawable/ic_calendar"
-                android:contentDescription="calendar"
-                android:tint="@color/accent"/>
-        </LinearLayout>
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_history"
+        android:layout_marginTop="12dp" />
 
-        <!-- Today's calories card -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardToday"
-            android:layout_width="match_parent"
-            android:layout_height="140dp"
-            android:layout_marginBottom="12dp"
-            app:cardCornerRadius="12dp"
-            app:cardBackgroundColor="@color/md_card">
-
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:padding="16dp">
-
-                <TextView
-                    android:id="@+id/tvTodayLabel"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Today's Calories"
-                    android:textColor="@color/muted"
-                    android:textSize="14sp"/>
-
-                <TextView
-                    android:id="@+id/txtTodayCalories"
-                    android:layout_below="@id/tvTodayLabel"
-                    android:layout_marginTop="8dp"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="0 kcal"
-                    android:textColor="@color/text_primary"
-                    android:textSize="28sp"
-                    android:textStyle="bold"/>
-
-                <Button
-                    android:id="@+id/btnViewDaily"
-                    android:layout_alignParentEnd="true"
-                    android:layout_centerVertical="true"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Open"
-                    android:textAllCaps="false"
-                    android:backgroundTint="@color/accent"
-                    android:textColor="@color/md_bg"/>
-            </RelativeLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Quick actions -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Quick Actions"
-            android:textColor="@color/text_primary"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:layout_marginBottom="8dp"/>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:weightSum="2">
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardScan"
-                android:layout_width="0dp"
-                android:layout_weight="1"
-                android:layout_height="120dp"
-                android:layout_marginEnd="8dp"
-                app:cardBackgroundColor="@color/md_card"
-                app:cardCornerRadius="12dp"
-                android:clickable="true"
-                android:foreground="?attr/selectableItemBackground">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center">
-
-                    <ImageView
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:src="@drawable/ic_scan"
-                        android:contentDescription="Scan"
-                        android:tint="@color/accent"/>
-
-                    <TextView
-                        android:layout_marginTop="12dp"
-                        android:text="Scan"
-                        android:textColor="@color/text_primary"
-                        android:textSize="16sp"/>
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/cardSearch"
-                android:layout_width="0dp"
-                android:layout_weight="1"
-                android:layout_height="120dp"
-                android:layout_marginStart="8dp"
-                app:cardBackgroundColor="@color/md_card"
-                app:cardCornerRadius="12dp"
-                android:clickable="true"
-                android:foreground="?attr/selectableItemBackground">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:orientation="vertical"
-                    android:gravity="center">
-
-                    <ImageView
-                        android:layout_width="48dp"
-                        android:layout_height="48dp"
-                        android:src="@drawable/ic_search"
-                        android:contentDescription="Search"
-                        android:tint="@color/accent"/>
-
-                    <TextView
-                        android:layout_marginTop="12dp"
-                        android:text="Search"
-                        android:textColor="@color/text_primary"
-                        android:textSize="16sp"/>
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-        </LinearLayout>
-
-        <!-- Recent items placeholder -->
-        <TextView
-            android:layout_marginTop="18dp"
-            android:text="Recent Scans"
-            android:textColor="@color/text_primary"
-            android:textSize="16sp" />
-
-        <TextView
-            android:layout_marginTop="8dp"
-            android:text="No recent scans. Scan a barcode to see nutrition quickly."
-            android:textColor="@color/muted"/>
-    </LinearLayout>
-</androidx.core.widget.NestedScrollView>
+</LinearLayout>
